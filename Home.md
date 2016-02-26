@@ -21,6 +21,6 @@ Methods:
 * woe -- Calculate woe of each feature category and information value. Returns numpy array of woe dictionaries, and numpy array of information value of each feature.
 * woe_single_x -- Calculate woe and information for a single feature. Returns woe dictionary, and information value of this feature.
 * woe_replace -- Replace the explanatory feature categories with its woe value. Returns the new numpy array in which woe values filled.
-* combined_iv -- Calcute the information vlaue of combination features. Returns woe dictionary and information value of combined features.
+* combined_iv -- Calcute the information vlaue of combination features. Returns woe dictionary and information value of combined features. This method is in order by work with evolutionary algorithms like PSO or GA to select optimized features combination.
 
 Details please refer to comments in the code.
